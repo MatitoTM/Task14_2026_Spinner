@@ -22,5 +22,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Task14_2026_Spinner‎"
+rootProject.name = "Task14_2026_Spinner"
 include(":app")
